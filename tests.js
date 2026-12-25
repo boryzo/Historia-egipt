@@ -1,0 +1,122 @@
+const TESTS=[
+{title:"Początki ludzkości",desc:"Pierwsi ludzie, jaskinie, ogień i narzędzia z kamienia.",questions:[
+{q:"Gdzie pojawili się najstarsi przodkowie współczesnych ludzi?",a:["W Europie","W Afryce","W Azji","W Ameryce"],correct:1,why:"Podręcznik mówi, że najstarsi przodkowie ludzi pojawili się w Afryce około 300 tysięcy lat temu."},
+{q:"Malowidło z jaskini Lascaux znajduje się we…",a:["Włoszech","Hiszpanii","Francji","Grecji"],correct:2,why:"Jaskinia Lascaux leży we Francji, a malowidła wykonano około 15 tysięcy lat temu."},
+{q:"Co najczęściej przedstawiały malowidła na ścianach jaskiń?",a:["Miasta","Zwierzęta","Statki","Mapy"],correct:1,why:"Prehistoryczni ludzie malowali najczęściej zwierzęta."},
+{q:"Jak nazywamy okres dziejów przed wynalezieniem pisma?",a:["Starożytność","Średniowiecze","Prehistoria","Nowożytność"],correct:2,why:"Prehistoria to okres, w którym nie znano jeszcze pisma."},
+{q:"Gdzie mieszkali pierwsi ludzie?",a:["W pałacach","W jaskiniach i szałasach","W miastach","W piramidach"],correct:1,why:"Mieszkali w jaskiniach i szałasach z gałęzi lub kości, pokrytych skórami zwierząt."},
+{q:"Koczowniczy tryb życia oznacza, że ludzie…",a:["Mieszkali stale w jednym mieście","Wędrowali w poszukiwaniu pożywienia","Uprawiali ziemię","Budowali świątynie"],correct:1,why:"Zatrzymywali się krótko w jednym miejscu i ruszali dalej za pożywieniem."},
+{q:"Zbieracko-łowiecki tryb życia polegał na…",a:["Handlu i rzemiośle","Zbieraniu roślin i polowaniu","Uprawie zbóż","Hodowli bydła"],correct:1,why:"Zbierali jadalne rośliny i jaja oraz łowili zwierzęta."},
+{q:"Z czego robiono najprostsze narzędzia pierwszych ludzi?",a:["Z żelaza","Z plastiku","Z kamienia, kości i drewna","Z brązu"],correct:2,why:"Posługiwali się narzędziami z kamienia, kości i drewna."},
+{q:"Epokę kamienia łupanego inaczej nazywamy…",a:["Neolitem","Paleolitem","Starożytnością","Epoką brązu"],correct:1,why:"Paleolit to starsza epoka kamienia."},
+{q:"Do czego służył ludziom ogień?",a:["Tylko do oświetlania jaskiń","Do światła, ciepła, obrony i przygotowywania żywności","Do wytopu żelaza","Do pisania"],correct:1,why:"Ogień dawał światło i ciepło, chronił przed zwierzętami i pomagał przygotować jedzenie."}
+]},
+{title:"Rewolucja neolityczna",desc:"Pierwsi rolnicy, Żyzny Półksiężyc i osiadły tryb życia.",questions:[
+{q:"Co spowodowało zmiany w życiu ludzi około 10 tysięcy lat temu?",a:["Wynalezienie pisma","Ocieplenie klimatu","Powstanie miast","Wynalezienie koła"],correct:1,why:"Stopniały lodowce, podniósł się poziom wód, wyrosły lasy i przybyło zwierząt."},
+{q:"Gdzie ludzie nauczyli się uprawiać rośliny i hodować zwierzęta?",a:["W Żyznym Półksiężycu","W Egipcie","W Chinach","W Europie"],correct:0,why:"Na Bliskim Wschodzie, na obszarze zwanym Żyznym Półksiężycem."},
+{q:"Żyzny Półksiężyc to obszar, na którym…",a:["Powstały piramidy","Najwcześniej rozwinęło się rolnictwo","Wynaleziono pismo klinowe","Mieszkali faraonowie"],correct:1,why:"Tam najwcześniej rozwinęło się rolnictwo."},
+{q:"Osiadły tryb życia oznacza, że ludzie…",a:["Wędrowali za zwierzętami","Zaczęli mieszkać stale w jednym miejscu","Mieszkali na statkach","Żyli tylko w jaskiniach"],correct:1,why:"Przestali wędrować i stali się rolnikami oraz pasterzami."},
+{q:"Neolit to inaczej…",a:["Starsza epoka kamienia","Młodsza epoka kamienia","Epoka żelaza","Starożytność"],correct:1,why:"Neolit nazywamy młodszą epoką kamienia."},
+{q:"Rewolucja neolityczna to…",a:["Wojna rolników","Wielkie przemiany związane z rolnictwem i osiadłym życiem","Budowa piramid","Wynalezienie pisma"],correct:1,why:"Choć trwała długo, zmieniła życie ludzkości tak bardzo, że nazywa się ją rewolucją."},
+{q:"Które rośliny uprawiali ludzie neolitu?",a:["Ryż i kukurydzę","Pszenicę, jęczmień, groch i len","Ziemniaki i pomidory","Kawę i herbatę"],correct:1,why:"Uprawiali m.in. pszenicę, jęczmień, groch, len i drzewa owocowe."},
+{q:"Które zwierzęta hodowano w neolicie?",a:["Konie i wielbłądy","Krowy, kozy, świnie i owce","Psy i koty tylko","Słonie"],correct:1,why:"Hodowano krowy, kozy, świnie i owce."},
+{q:"Do czego służyły gliniane naczynia?",a:["Do przechowywania żywności","Do pisania","Jako broń","Do budowy domów"],correct:0,why:"Garncarstwo dawało naczynia do przechowywania żywności."},
+{q:"Z czego tkano ubrania na krosnach?",a:["Z bawełny i jedwabiu","Z owczej wełny lub lnu","Ze skór mamutów","Z papirusu"],correct:1,why:"Ubrania z wełny lub lnu były praktyczniejsze niż ze skóry zwierząt."}
+]},
+{title:"Pierwsze cywilizacje nad rzekami",desc:"Wielkie rzeki, cywilizacja, miasta i państwa.",questions:[
+{q:"Gdzie powstały pierwsze cywilizacje?",a:["W górach","W dolinach wielkich rzek","Na pustyniach","Nad oceanami"],correct:1,why:"Rozwinęły się w dolinach wielkich rzek, np. Nilu, Tygrysu i Eufratu."},
+{q:"Cywilizację tworzy społeczność, która…",a:["Żyje w jaskiniach","Ma zorganizowaną władzę, miasta i pismo","Poluje na mamuty","Nie zna rolnictwa"],correct:1,why:"Cywilizacja osiągnęła wysoki poziom rozwoju: ma władzę, miasta i posługuje się pismem."},
+{q:"Mezopotamia leżała między rzekami…",a:["Nilem i Jordanem","Tygrysem i Eufratem","Indusem i Gangesem","Huang He i Jangcy"],correct:1,why:"Mezopotamia, czyli Międzyrzecze, leżała między Tygrysem a Eufratem."},
+{q:"Cywilizacja egipska rozwinęła się nad…",a:["Eufratem","Indusem","Nilem","Huang He"],correct:2,why:"Egipt rozwinął się w dolinie Nilu."},
+{q:"Dlaczego pola nad rzekami były urodzajne?",a:["Rzeki wylewały i nawadniały pola","Było tam dużo lasów","Padał śnieg","Ziemię przywożono statkami"],correct:0,why:"Coroczne wylewy nawadniały pola uprawne."},
+{q:"Co budowali mieszkańcy Mezopotamii, by radzić sobie z wodą?",a:["Piramidy","Kanały nawadniające i wały","Mosty wiszące","Latarnie morskie"],correct:1,why:"Budowali kanały nawadniające i usypywali wały chroniące przed powodzią."},
+{q:"Około 3500 roku p.n.e. w Mezopotamii i Egipcie…",a:["Powstały osady przekształcające się w miasta","Wynaleziono druk","Zbudowano Wielki Mur","Powstało Cesarstwo Rzymskie"],correct:0,why:"Powstały osady, które zaczęły przekształcać się w miasta."},
+{q:"Kto mieszkał w pierwszych miastach oprócz rolników?",a:["Tylko kapłani","Kupcy i rzemieślnicy","Tylko żołnierze","Marynarze"],correct:1,why:"Do miast ściągali kupcy i rzemieślnicy, którzy wymieniali towary na żywność."},
+{q:"Miasto-państwo to…",a:["Bardzo duże miasto","Wspólnota z własnym terytorium i władcą","Stolica Egiptu","Świątynia"],correct:1,why:"Zorganizowana wspólnota posiadająca terytorium i zarządzana przez władcę przerodziła się w miasto-państwo."},
+{q:"Kto wspierał władcę w rządzeniu państwem?",a:["Urzędnicy","Kupcy","Rolnicy","Niewolnicy"],correct:0,why:"Urzędnicy kierowali konkretnymi pracami, np. budową kanałów."}
+]},
+{title:"Mezopotamia",desc:"Zigguraty, politeizm, Hammurabi i koło.",questions:[
+{q:"Politeizm to…",a:["Wiara w jednego boga","Wiara w wielu bogów","Brak wiary","Wiara w faraona"],correct:1,why:"Politeizm, czyli wielobóstwo, to wiara w wielu bogów."},
+{q:"Ziggurat to…",a:["Grobowiec faraona","Wysoka świątynia w Mezopotamii","Rodzaj pisma","Miasto w Indiach"],correct:1,why:"Zigguraty były wysokimi świątyniami budowanymi dla bogów."},
+{q:"Dlaczego świątynie budowano jak najwyżej?",a:["Żeby widzieć rzekę","Żeby były bliżej nieba","Żeby chroniły przed powodzią","Żeby mieszkał tam król"],correct:1,why:"Na szczycie zigguratu, najbliżej nieba, znajdowała się świątynia bóstwa."},
+{q:"Kapłani w Mezopotamii…",a:["Byli pośrednikami między ludźmi a bogami","Uprawiali ziemię","Byli niewolnikami","Budowali statki"],correct:0,why:"Kapłanów uważano za pośredników ludzi z bogami; zarządzali też spichlerzami."},
+{q:"Kto z czasem przejął władzę w miastach Mezopotamii?",a:["Kupcy","Wodzowie, którzy stali się królami","Kapłanki","Rolnicy"],correct:1,why:"Wodzowie umocnili pozycję w walkach i stali się królami."},
+{q:"Kodeks Hammurabiego to…",a:["Zbiór praw Mezopotamii","Księga umarłych","Spis bogów","Mapa rzek"],correct:0,why:"Hammurabi opublikował zbiór praw dla swojego państwa."},
+{q:"Kary w kodeksie Hammurabiego były…",a:["Łagodne","Surowe, np. oko za oko","Tylko pieniężne","Nie było kar"],correct:1,why:"Np. za wybicie oka karano wybiciem oka."},
+{q:"Prawa Hammurabiego wyryto na…",a:["Papirusie","Kamiennych słupach w miejscach publicznych","Ścianach piramid","Glinianych naczyniach"],correct:1,why:"Władca kazał ustawić w świątyniach i miejscach publicznych kamienne słupy z prawami."},
+{q:"Mieszkańcom Mezopotamii prawdopodobnie zawdzięczamy wynalezienie…",a:["Pisma obrazkowego","Koła","Papieru","Kalendarza"],correct:1,why:"Dzięki kołu możliwe stało się budowanie wozów transportowych i bojowych."},
+{q:"Rydwan to…",a:["Statek","Wóz bojowy","Świątynia","Narzędzie rolnicze"],correct:1,why:"Rydwany były wozami bojowymi."}
+]},
+{title:"Wynalezienie pisma",desc:"Pismo obrazkowe, klinowe i hieroglify.",questions:[
+{q:"Pismo powstało około…",a:["8000 lat p.n.e.","3500 lat p.n.e.","1000 lat p.n.e.","100 lat p.n.e."],correct:1,why:"Pismo powstało około 3500 lat p.n.e. w Mezopotamii i Egipcie."},
+{q:"Najstarsze pismo, z małych obrazków, nazywamy…",a:["Klinowym","Obrazkowym","Alfabetycznym","Hieroglifami tylko"],correct:1,why:"Pismo obrazkowe było zbiorem małych obrazków przedstawiających przedmioty i zwierzęta."},
+{q:"Z pisma obrazkowego w Mezopotamii powstało pismo…",a:["Klinowe","Łacińskie","Chińskie","Runiczne"],correct:0,why:"Upraszczano kształty znaków i tak powstało pismo klinowe."},
+{q:"Na czym pisano pismem klinowym?",a:["Na papirusie","Na glinianych tabliczkach","Na papierze","Na jedwabiu"],correct:1,why:"Zapisane tabliczki suszono na słońcu lub wypalano w piecu."},
+{q:"Czym odciskano znaki klinowe w glinie?",a:["Pędzlem","Trzcinowym rylcem","Piórem","Nożem"],correct:1,why:"Używano patyczków, czyli trzcinowych rylców."},
+{q:"Hieroglify to pismo używane w…",a:["Mezopotamii","Starożytnym Egipcie","Chinach","Indiach"],correct:1,why:"Hieroglify były pismem obrazkowym Egiptu."},
+{q:"Jeden znak hieroglificzny mógł oznaczać…",a:["Tylko literę","Całe słowo, sylabę, a czasem głoskę","Tylko liczbę","Zdanie"],correct:1,why:"Dlatego odczytywanie hieroglifów było bardzo trudne."},
+{q:"Dlaczego wynaleziono pismo?",a:["Do malowania jaskiń","Do prowadzenia spisów, rachunków i zapisywania praw","Do zabawy","Do ozdabiania świątyń"],correct:1,why:"Zarządzanie państwem wymagało spisów, rachunków i przekazywania informacji."},
+{q:"Ludzie potrafiący pisać i czytać byli…",a:["Niewolnikami","Cenieni, pracowali dla władcy, urzędników, kapłanów i kupców","Prześladowani","Tylko rolnikami"],correct:1,why:"Z ich usług korzystali władcy, urzędnicy, kapłani i kupcy."},
+{q:"Wraz z pismem ludzkość przeszła z prehistorii do…",a:["Średniowiecza","Starożytności","Nowożytności","Neolitu"],correct:1,why:"Epokę, w której znano pismo, nazywamy starożytnością."}
+]},
+{title:"Indie i Chiny",desc:"Dolina Indusu, Mohendżo Daro, jedwab i Wielki Mur.",questions:[
+{q:"Cywilizacja w dolinie Indusu rozwinęła się około…",a:["XXVI wieku p.n.e.","X wieku p.n.e.","I wieku n.e.","VIII wieku p.n.e."],correct:0,why:"Rozwinęła się około XXVI wieku p.n.e. w dolinie rzeki Indus."},
+{q:"Najsłynniejsze miasta cywilizacji Indusu to…",a:["Babilon i Teby","Mohendżo Daro i Harappa","Memfis i Giza","Pekin i Szanghaj"],correct:1,why:"Najsłynniejszymi miastami były Mohendżo Daro i Harappa."},
+{q:"Mieszkańcy doliny Indusu posługiwali się…",a:["Pismem klinowym","Hieroglifami","Pismem obrazkowym","Alfabetem"],correct:2,why:"Ich cywilizacja posługiwała się pismem obrazkowym, którego do dziś nie odczytano."},
+{q:"Mohendżo Daro było otoczone…",a:["Piramidami","Ceglanym murem chroniącym przed powodzią","Lasem","Morzem"],correct:1,why:"Miasto otaczał ceglany mur, a budowniczowie zadbali o wodociąg i kanalizację."},
+{q:"Starożytne Chiny rozwinęły się w dorzeczu rzeki…",a:["Nil","Indus","Huang He","Eufrat"],correct:2,why:"Cywilizacja Chin powstała w dorzeczu Huang He, Żółtej Rzeki."},
+{q:"Chińczycy wynaleźli…",a:["Papier","Papirus","Pismo klinowe","Koło"],correct:0,why:"Chińczycy wytwarzali papier, który w Europie zaczęto używać tysiąc lat później."},
+{q:"Jedwab transportowano na zachód…",a:["Nilom","Jedwabnym Szlakiem","Morzem Czerwonym","Kanałami"],correct:1,why:"Kupcy transportowali jedwab tysiące kilometrów słynnym Jedwabnym Szlakiem."},
+{q:"Wielki Mur Chiński miał chronić państwo przed…",a:["Powodziami","Najazdami sąsiadów z północy","Trzęsieniami ziemi","Suszą"],correct:1,why:"Mur miał chronić państwo przed najazdami z północy."},
+{q:"Długość Wielkiego Muru wynosi ponad…",a:["500 kilometrów","1000 kilometrów","5000 kilometrów","50 kilometrów"],correct:2,why:"Jego długość wynosi ponad 5 tysięcy kilometrów."},
+{q:"Pierwsze państwo chińskie utworzyli władcy w…",a:["XXVI wieku p.n.e.","XVIII wieku p.n.e.","VI wieku p.n.e.","I wieku n.e."],correct:1,why:"W XVIII wieku p.n.e. władcy tego regionu utworzyli pierwsze państwo chińskie."}
+]},
+{title:"Egipt – faraon i społeczeństwo",desc:"Władza faraona, urzędnicy, kapłani, chłopi i niewolnicy.",questions:[
+{q:"Faraon to…",a:["Kapłan egipski","Władca starożytnego Egiptu o nieograniczonej władzy","Bóg słońca","Urzędnik"],correct:1,why:"Faraon miał nieograniczoną władzę nad wszystkimi mieszkańcami."},
+{q:"Monarchia to forma rządów, w której władzę sprawuje…",a:["Rada kapłanów","Jedna osoba, zazwyczaj dożywotnio","Lud w głosowaniu","Armia"],correct:1,why:"W monarchii rządzi jedna osoba, np. król lub faraon."},
+{q:"Egipcjanie uważali faraona za…",a:["Zwykłego człowieka","Ziemskie wcielenie boga słońca","Kapłana","Wodza wojskowego tylko"],correct:1,why:"Uważali go za ziemskie wcielenie boga słońca."},
+{q:"Władza faraona była dziedziczna, czyli…",a:["Wybierano go co rok","Przechodziła z ojca na syna","Zależała od kapłanów","Losowano ją"],correct:1,why:"Władza przechodziła z ojca na syna."},
+{q:"Biało-czerwona korona faraona symbolizowała…",a:["Boga słońca","Dwie części Egiptu tworzące jedno państwo","Nil","Wojnę"],correct:1,why:"Korona symbolizowała dwie części Egiptu połączone w jedno państwo."},
+{q:"Laska pasterska faraona była symbolem…",a:["Władzy faraona jako pasterza ludu","Rolnictwa","Wojny","Kapłaństwa"],correct:0,why:"Oznaczała władzę faraona jako pasterza ludu."},
+{q:"Kto pomagał faraonowi w rządzeniu państwem?",a:["Niewolnicy","Urzędnicy","Kupcy","Chłopi"],correct:1,why:"Urzędnicy odpowiadali m.in. za budowę świątyń i organizację pracy."},
+{q:"Najliczniejszą grupę społeczeństwa Egiptu stanowili…",a:["Kapłani","Urzędnicy","Chłopi, rzemieślnicy i kupcy","Żołnierze"],correct:2,why:"Przeważającą część społeczeństwa stanowili chłopi, rzemieślnicy i kupcy."},
+{q:"Na chłopach spoczywał obowiązek…",a:["Pisania hieroglifów","Utrzymywania faraona, urzędników, kapłanów i żołnierzy","Budowania statków","Handlu z Chinami"],correct:1,why:"Chłopi oddawali daniny i pracowali przy nawadnianiu pól oraz wielkich budowach."},
+{q:"Niewolnikami w Egipcie byli zazwyczaj…",a:["Kapłani","Jeńcy wojenni","Kupcy","Urzędnicy"],correct:1,why:"Nieliczną grupę niewolników stanowili zazwyczaj jeńcy wojenni."}
+]},
+{title:"Bogowie i życie pozagrobowe",desc:"Re, Ozyrys, Horus, Izyda, Anubis i mumie.",questions:[
+{q:"Egipcjanie byli politeistami, czyli wierzyli w…",a:["Jednego boga","Wielu bogów","Brak bogów","Tylko faraona"],correct:1,why:"Wierzyli w wielu bogów, często przedstawianych z głowami zwierząt."},
+{q:"Re był bogiem…",a:["Umarłych","Słońca, panem wszechświata i nieba","Rolnictwa","Wojny"],correct:1,why:"Re przedstawiano z tarczą słoneczną."},
+{q:"Ozyrys był bogiem…",a:["Słońca","Odradzającego się życia i śmierci","Morza","Mądrości"],correct:1,why:"Ozyrys nauczył ludzi uprawy roli i sądził zmarłych."},
+{q:"Horus, opiekun władców, był przedstawiany z głową…",a:["Szakala","Sokoła","Lwa","Kobry"],correct:1,why:"Horusa przedstawiano z głową sokoła."},
+{q:"Izyda była…",a:["Żoną Ozyrysa i matką Horusa","Boginią wojny","Faraonem","Kapłanką"],correct:0,why:"Izyda była opiekunką rodziny, patronką małżeństwa i macierzyństwa."},
+{q:"Anubis, bóg umarłych i mumifikacji, miał głowę…",a:["Sokoła","Szakala","Kota","Byka"],correct:1,why:"Anubisa przedstawiano z głową szakala."},
+{q:"Dlaczego Egipcjanie balsamowali zwłoki?",a:["Dla ozdoby","Wierzyli, że dusza nie może istnieć bez ciała","Żeby sprzedać mumie","Z nakazu faraona tylko"],correct:1,why:"Starali się zachować ciało w jak najlepszym stanie dla życia pozagrobowego."},
+{q:"Mumia to…",a:["Grobowiec","Zabalsamowane ciało owinięte bandażami","Sarkofag","Posąg boga"],correct:1,why:"Balsamowano zwłoki i owijano je bandażami, tak powstawała mumia."},
+{q:"Po śmierci człowiek stawał przed sądem boga…",a:["Re","Ozyrysa","Horusa","Anubisa"],correct:1,why:"W sali sądu Ozyrysa ważono serce zmarłego."},
+{q:"Jeśli w życiu przeważały dobre uczynki, zmarły…",a:["Znikał","Szła do raju","Wracał na ziemię","Stawał się faraonem"],correct:1,why:"Jeśli postępował źle, duszę zabierał potwór."}
+]},
+{title:"Nauka, mumie i piramidy",desc:"Matematyka, astronomia, medycyna i grobowce faraonów.",questions:[
+{q:"Egipcjanie pisali na materiale zwanym…",a:["Papierem","Papirusem","Pergaminem","Jedwabiem"],correct:1,why:"Cienkie arkusze papirusu wyrabiali z łodyg rośliny rosnącej nad Nilem."},
+{q:"Budowa piramid wymagała znajomości…",a:["Geografii","Matematyki","Chemii","Biologii"],correct:1,why:"Egipscy uczeni opracowali sposoby obliczania powierzchni i objętości figur."},
+{q:"Egipski rok liczył…",a:["360 dni","365 dni i składał się z 12 miesięcy","300 dni","12 miesięcy po 31 dni"],correct:1,why:"Każdy miesiąc dzielił się na 30 dni, a rok miał 365 dni."},
+{q:"Kalendarz Egipcjanie opracowali dzięki znajomości…",a:["Matematyki tylko","Astronomii – obserwowali ruch planet i gwiazd","Medycyny","Geografii"],correct:1,why:"Znali astronomię i potrafili obserwować ruch planet i gwiazd na niebie."},
+{q:"Mieszkańcy Egiptu znali się też na…",a:["Medycynie: ziołolecznictwie i operacjach","Elektronice","Lotnictwie","Chemii przemysłowej"],correct:0,why:"Stosowali ziołolecznictwo i przeprowadzali operacje."},
+{q:"Piramidy były…",a:["Świątyniami","Grobowcami faraonów","Pałacami","Spichlerzami"],correct:1,why:"Tylko niektórym faraonom wznoszono wspaniałe grobowce w formie piramid."},
+{q:"Budowa piramidy trwała zazwyczaj…",a:["Kilka miesięcy","Kilkadziesiąt lat i zatrudniano przy niej kilkanaście tysięcy osób","Jeden rok","Tydzień"],correct:1,why:"Ściany musiały złączyć się w wierzchołku, co wymagało obliczeń matematycznych."},
+{q:"Sfinks to posąg…",a:["Człowieka z głową lwa","Lwa z głową człowieka","Sokoła","Szakala"],correct:1,why:"Piramid strzeże Sfinks – posąg lwa z głową człowieka."},
+{q:"Tutanchamon objął władzę w wieku około…",a:["30 lat","Dziesięciu lat","20 lat","50 lat"],correct:1,why:"Żył w XIV wieku p.n.e., rządził z pomocą doradców i zmarł młodo."},
+{q:"Grobowiec Tutanchamona odkryli archeolodzy w…",a:["1822 roku","1922 roku","2022 roku","2500 roku p.n.e."],correct:1,why:"Znaleziono w nim złotą maskę uważaną za arcydzieło sztuki egipskiej."}
+]},
+{title:"Powtórka całego działu",desc:"Mieszanka pytań ze wszystkich lekcji – jak na sprawdzianie.",questions:[
+{q:"Rewolucja neolityczna miała miejsce około…",a:["3500 lat p.n.e.","8 tysięcy lat p.n.e. na Bliskim Wschodzie","2500 lat p.n.e.","XIV wieku p.n.e."],correct:1,why:"Około 8 tysięcy lat p.n.e. ludzie zaczęli prowadzić osiadły tryb życia i uprawiać ziemię."},
+{q:"Mezopotamia, inaczej Międzyrzecze, to kraina leżąca w Azji w dolinie między rzekami…",a:["Nilem i Eufratem","Tygrysem i Eufratem","Indusem i Nilem","Huang He i Tygrysem"],correct:1,why:"Mezopotamia leżała między Tygrysem a Eufratem."},
+{q:"Egipt leży w…",a:["Południowo-zachodniej Afryce","Północno-wschodniej Afryce, nad rzeką Nil","Azji, nad Eufratem","Europie"],correct:1,why:"Cywilizacja egipska rozwinęła się nad Nilem w Afryce."},
+{q:"Które zdanie jest fałszywe?",a:["Starożytni Egipcjanie byli politeistami","Faraonowie rządzili w państwach Mezopotamii","Mumifikacja to zabezpieczanie ciała zmarłego przed rozpadem","Hieroglify to pismo obrazkowe Egiptu"],correct:1,why:"Faraonowie rządzili Egiptem, a w Mezopotamii rządzili królowie."},
+{q:"Egipt był „darem Nilu”, ponieważ…",a:["Nil był bogiem","Wylewy Nilu nawadniały pola i umożliwiały rolnictwo","Nil płynął przez piramidy","Egipcjanie mieszkali na statkach"],correct:1,why:"Bez wody Nilu nie byłoby pól uprawnych ani cywilizacji egipskiej."},
+{q:"Na szczycie piramidy społeczeństwa egipskiego stał…",a:["Kapłan","Urzędnik","Faraon","Kupiec"],correct:2,why:"Faraon zajmował szczyt, a u podstawy byli najliczniejsi mieszkańcy bez wpływu na rządzenie."},
+{q:"Który wynalazek był najważniejszy dla rozwoju cywilizacji?",a:["Koło","Pismo","Garncarstwo","Tkactwo"],correct:1,why:"Podręcznik podkreśla, że najważniejszym wynalazkiem było wynalezienie pisma."},
+{q:"Koczowniczy tryb życia to sposób życia polegający na…",a:["Uprawie ziemi","Przemieszczaniu się w celu zdobywania pożywienia","Handlu","Budowie miast"],correct:1,why:"Ludzie żyli ze zbieractwa i łowiectwa, wędrując za pożywieniem."},
+{q:"Cywilizacja to społeczność, która…",a:["Żyje w jaskiniach","Osiągnęła wysoki poziom rozwoju, ma władzę, miasta i pismo","Nie zna rolnictwa","Wędruje za zwierzętami"],correct:1,why:"Tak podręcznik definiuje cywilizację."},
+{q:"Wiara w wielu bogów to…",a:["Monoteizm","Politeizm","Ateizm","Koczownictwo"],correct:1,why:"Politeizm, czyli wielobóstwo, wyznawali mieszkańcy Mezopotamii i Egiptu."}
+]}
+];
