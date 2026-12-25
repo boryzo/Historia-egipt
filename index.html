@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testy z historii – Narodziny cywilizacji</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#243044;--muted:#687386;--accent:#b7791f;--accent2:#315c8c;--good:#237a3c;--bad:#b3261e;--line:#e3d9c6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#243044,#315c8c);color:#fff;padding:28px 18px;text-align:center}
+header h1{margin:0 0 8px;font-size:clamp(24px,5vw,40px)}header p{margin:0;opacity:.9}
+main{max-width:920px;margin:0 auto;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(36,48,68,.06)}
+.card h2{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);margin:0 0 14px;line-height:1.45}
+button{font:inherit;border:0;border-radius:999px;padding:11px 18px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+button:hover{filter:brightness(1.06)}button.secondary{background:#e9e1d2;color:var(--ink)}
+.hidden{display:none!important}
+.progress{height:10px;background:#e9e1d2;border-radius:999px;overflow:hidden;margin:14px 0}.progress div{height:100%;background:var(--accent2);width:0;transition:width .25s}
+.q{font-size:20px;font-weight:700;line-height:1.4;margin:10px 0 16px}
+.answers{display:grid;gap:10px}.answers button{text-align:left;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600}
+.answers button.correct{border-color:var(--good);background:#eaf6ee}.answers button.wrong{border-color:var(--bad);background:#fdecea}
+.answers button:disabled{cursor:default;opacity:1}
+.feedback{margin:16px 0;padding:14px 16px;border-radius:14px;line-height:1.5}.feedback.good{background:#eaf6ee}.feedback.bad{background:#fdecea}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+.score{font-size:42px;font-weight:800;text-align:center;margin:10px 0}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:14px}
+.badge{display:inline-block;background:#f3e5c3;color:#7a5410;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;margin-bottom:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>🏺 Testy z historii</h1>
+<p>III. Narodziny cywilizacji – od koczowników do starożytnego Egiptu</p>
+</header>
+<main>
+<section id="home">
+<p>Wybierz test. Każdy ma <strong>10 pytań</strong>. Po odpowiedzi od razu zobaczysz, czy jest dobra, i krótkie wyjaśnienie.</p>
+<div class="grid" id="testGrid"></div>
+</section>
+<section id="quiz" class="hidden">
+<div class="card">
+<div class="row"><span class="badge" id="quizTitle"></span><button class="secondary" id="quitBtn">← Lista testów</button></div>
+<div class="progress"><div id="bar"></div></div>
+<div id="counter" style="color:var(--muted)"></div>
+<div class="q" id="question"></div>
+<div class="answers" id="answers"></div>
+<div id="feedback" class="feedback hidden"></div>
+<div class="row"><span></span><button id="nextBtn" class="hidden">Następne pytanie →</button></div>
+</div>
+</section>
+<section id="result" class="hidden">
+<div class="card" style="text-align:center">
+<h2 id="resultTitle">Wynik</h2>
+<div class="score" id="score"></div>
+<p id="resultText"></p>
+<div class="row" style="justify-content:center">
+<button id="retryBtn">Rozwiąż jeszcze raz</button>
+<button class="secondary" id="homeBtn">Lista testów</button>
+</div>
+</div>
+</section>
+</main>
+<footer>Testy przygotowane na podstawie podręcznika do historii, dział „Narodziny cywilizacji”.</footer>
+<script src="tests.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+let current=null,idx=0,score=0,answered=false;
+function show(id){['home','quiz','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'})}
+function renderHome(){
+  $('testGrid').innerHTML=TESTS.map((t,i)=>`<article class="card"><span class="badge">Test ${i+1}</span><h2>${t.title}</h2><p>${t.desc}</p><button onclick="start(${i})">Start ▶</button></article>`).join('');
+}
+function start(i){current=i;idx=0;score=0;show('quiz');renderQ()}
+function renderQ(){
+  answered=false;const t=TESTS[current],q=t.questions[idx];
+  $('quizTitle').textContent=`Test ${current+1}: ${t.title}`;
+  $('counter').textContent=`Pytanie ${idx+1} z ${t.questions.length} • Punkty: ${score}`;
+  $('bar').style.width=(idx/t.questions.length*100)+'%';
+  $('question').textContent=q.q;
+  $('feedback').className='feedback hidden';$('nextBtn').classList.add('hidden');
+  $('answers').innerHTML=q.a.map((a,j)=>`<button onclick="answer(${j},this)">${'ABCD'[j]}. ${a}</button>`).join('');
+}
+function answer(j,btn){
+  if(answered)return;answered=true;const q=TESTS[current].questions[idx];
+  const buttons=[...$('answers').children];buttons.forEach(b=>b.disabled=true);
+  buttons[q.correct].classList.add('correct');
+  const ok=j===q.correct;if(ok)score++;else btn.classList.add('wrong');
+  const f=$('feedback');f.className='feedback '+(ok?'good':'bad');
+  f.innerHTML=`<strong>${ok?'✅ Dobrze!':'❌ Nie tym razem.'}</strong> ${q.why}`;
+  $('counter').textContent=`Pytanie ${idx+1} z ${TESTS[current].questions.length} • Punkty: ${score}`;
+  $('bar').style.width=((idx+1)/TESTS[current].questions.length*100)+'%';
+  $('nextBtn').textContent=idx+1<TESTS[current].questions.length?'Następne pytanie →':'Zobacz wynik 🏁';
+  $('nextBtn').classList.remove('hidden');
+}
+$('nextBtn').onclick=()=>{idx++;if(idx<TESTS[current].questions.length)renderQ();else finish()};
+function finish(){
+  show('result');const total=TESTS[current].questions.length;
+  $('score').textContent=`${score} / ${total}`;
+  $('resultTitle').textContent=score===total?'🏆 Perfekcyjnie!':score>=8?'🎉 Świetny wynik!':score>=5?'👍 Dobrze, jeszcze trochę powtórki':'📚 Warto powtórzyć materiał';
+  $('resultText').textContent=`Test „${TESTS[current].title}” ukończony.`;
+}
+$('quitBtn').onclick=()=>show('home');$('homeBtn').onclick=()=>show('home');$('retryBtn').onclick=()=>start(current);
+renderHome();
+</script>
+</body>
+</html>
