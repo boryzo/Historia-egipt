@@ -40,7 +40,7 @@ footer{text-align:center;color:var(--muted);padding:22px;font-size:14px}
 <section id="start" class="card">
 <h2>Zasady sprawdzianu</h2>
 <p>Każde pytanie ma jedną poprawną odpowiedź i jest warte <strong>1 punkt</strong>. Przy pytaniach ze zdjęciem najpierw obejrzyj ilustrację z podręcznika, a potem wybierz odpowiedź. Po zaznaczeniu odpowiedzi zobaczysz, czy jest dobra. <strong>Jeśli odpowiesz źle, pokaże się wyjaśnienie</strong>, dlaczego poprawna jest inna odpowiedź. Na końcu otrzymasz wynik i ocenę.</p>
-<label>Imię i nazwisko ucznia<input id="name" placeholder="np. Pola Kowalska"></label>
+<label>Imię i nazwisko ucznia<input id="name" placeholder="np. Pola"></label>
 <label>Klasa<input id="klass" placeholder="np. 5a"></label>
 <button id="startBtn">Rozpocznij sprawdzian ▶</button>
 </section>
@@ -67,11 +67,12 @@ footer{text-align:center;color:var(--muted);padding:22px;font-size:14px}
 <script src="questions.js"></script>
 <script>
 const $=id=>document.getElementById(id);
-let idx=0,score=0,answered=false,results=[];
+let idx=0,score=0,answered=false,results=[],order=[];
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function show(id){['start','quiz','result'].forEach(x=>$(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'})}
-function start(){idx=0;score=0;results=[];show('quiz');render()}
+function start(){idx=0;score=0;results=[];order=shuffle(QUESTIONS.map(q=>{const ix=shuffle(q.a.map((_,i)=>i));return{...q,a:ix.map(i=>q.a[i]),correct:ix.indexOf(q.correct)}}));show('quiz');render()}
 function render(){
- answered=false;const q=QUESTIONS[idx];
+ answered=false;const q=order[idx];
  $('counter').textContent=`Pytanie ${idx+1} z ${QUESTIONS.length}`;
  $('points').textContent=`Punkty: ${score}`;
  $('bar').style.width=(idx/QUESTIONS.length*100)+'%';
@@ -81,7 +82,7 @@ function render(){
  $('answers').innerHTML=q.a.map((a,j)=>`<button onclick="answer(${j},this)">${'ABCD'[j]}. ${a}</button>`).join('');
 }
 function answer(j,btn){
- if(answered)return;answered=true;const q=QUESTIONS[idx];
+ if(answered)return;answered=true;const q=order[idx];
  const bs=[...$('answers').children];bs.forEach(b=>b.disabled=true);
  bs[q.correct].classList.add('correct');
  const ok=j===q.correct;if(ok)score++;else btn.classList.add('wrong');
